@@ -62,7 +62,7 @@ Thanks for checking in, and enjoy!
 <li>Assembled visuals of customer segmentation by six variables, demographics, quarterly cohort analysis, booked flights and points, and scorecards for metrics of revenue, CLV, and churn rate </li></ul>
 </details>
 
-🔗[Dataset](https://www.kaggle.com/datasets/agungpambudi/airline-loyalty-campaign-program-impact-on-flights) 🔗[Tableau (v2)](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/airline-loyalty-programs-v2/Amethyst-Airlines) | 🏷️`subscription` `airline-data` `tableau`
+🔗[Dataset](https://www.kaggle.com/datasets/agungpambudi/airline-loyalty-campaign-program-impact-on-flights) 🔗[Tableau](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/airline-loyalty-programs-v2/Amethyst-Airlines) | 🏷️`subscription` `airline-data` `tableau`
 
 <details>
 <summary><b>E-Commerce Sales Dashboard, Ruby Goods</b></summary>
