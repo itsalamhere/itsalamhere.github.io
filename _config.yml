@@ -1,7 +1,10 @@
 title: Mohamad Alamsyah
-logo: photo-circle.png
-description: Data Analyst | Data Scientist | Project Manager | Healthcare and Business
-show_downloads: false
+logo: assets/photo-circle.png
+description: <br><br>
+  Data Analyst | Data Scientist | Project Manager | Healthcare and Business <br><br>
+ |   <a href="https://public.tableau.com/app/profile/mohamad.alamsyah/vizzes"> <img src="assets/icon_Tableau.png" width="72" height="72" /> </a>   |
+     <a href="https://github.com/itsalamhere"> <img src="assets/icon_Github.png" width="72" height="72" /> </a>   | 
+     <a href="https://www.linkedin.com/in/mohamadalamsyah/"> <img src="assets/icon_LinkedIn.png" width="72" height="72" /> </a>   | 
 theme: jekyll-theme-minimal
 remote_theme: pages-themes/minimal@v0.2.0
 plugins:
