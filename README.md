@@ -79,7 +79,7 @@ Thanks for checking in, and enjoy!
 <details>
 <summary><b>Inventory and Sales Dashboard: shop.arianagrande.com</b></summary>
 <br>
-<img src="(https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/ariana-grande-merch-inventory/inventory-and-sales-dashboard-00.png)">
+<img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/ariana-grande-merch-inventory/inventory-and-sales-dashboard-00.png">
 <br>
 <ul><li>Developed a dashboard in Power BI from 800K+ real-time data to track inventory changes of a singer's merch shop from Shopify after the latest album release </li>
 <li>Calculated metrics of total estimated sales and number of products, along with creating filters of product search, album era, product type </li>
@@ -102,7 +102,7 @@ Thanks for checking in, and enjoy!
 <details>
 <summary><b>Dashboard of Pharma Sales: Kimia Farma, Indonesia</b></summary>
 <br>
-<img src="(https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/pharma-sales/pharma-sales-kimia-farma.png)">
+<img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/pharma-sales/pharma-sales-kimia-farma.png">
 <br>
 <ul><li>Developed a dashboard in Looker Studio for drug sales of a pharmacy retail company using a 4-year period dataset of 600,000+ anonymized transactions in 1,762 branches across Indonesia </li>
 <li>Displayed 5 metrics aimed towards cross-functional stakeholders such as average ratings, total sales, and top product by profit, along with filters on year period, city, provinces, and main islands </li></ul>
