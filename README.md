@@ -194,7 +194,7 @@ Thanks for checking in, and enjoy!
 <li>Conducted large-scale data cleaning of drug reviews, implementing HIPAA-compliant workflows to protect patient privacy, and streamlined drug names into three new columns of drug brands, usages, and generic names </li></ul>
 </details>
 
-🔗[Dataset](https://data.mendeley.com/datasets/64cc5w5dxy/1) 🔗[Github](https://github.com/itsalamhere/drug-reviews) 🔗[Tableau](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/DrugReviews-bigquery/drug-reviews-bigquery) 🔗[nbsanity (for sentiment-pred)](http://nbsanity.com/static/b1bbbf35ad4b1b11d37b82ebc47586eb/04-sentiment-prediction.html) | 🏷️`big-data` `data-cleaning` `Python` `PostgreSQL` `BigQuery` `Tableau` `natural-language-processing`
+🔗[Dataset](https://data.mendeley.com/datasets/64cc5w5dxy/1) 🔗[Github](https://github.com/itsalamhere/drug-reviews) 🔗[Tableau (updated with BigQuery)](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/DrugReviews-bigquery/drug-reviews-bigquery) 🔗[nbsanity (for sentiment-pred)](http://nbsanity.com/static/b1bbbf35ad4b1b11d37b82ebc47586eb/04-sentiment-prediction.html) | 🏷️`big-data` `data-cleaning` `Python` `PostgreSQL` `BigQuery` `Tableau` `natural-language-processing`
 
 <details>
 <summary><b>Revenue Prediction via Customer Lifetime Values (CLV)</b></summary>
