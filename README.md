@@ -7,65 +7,68 @@ I've been developing projects in healthcare and business, turning  data to insig
 Thanks for checking in, and enjoy!
 
 <details>
-<summary><b>Hospital Inpatient Discharges New York, 2020-2023</b></summary>
+<summary><b>Healthcare Quality Dashboard from Hospital Inpatient Discharges in New York</b> | Tableau</summary>
 
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/NY-inpatient-discharges/NY-inpatient-discharges.png">
 <br>
-<ul><li>Developed a dashboard from 8.4M+ data of de-identified hospital inpatient discharges in New York with Tableau to explore insights, featuring patient demographics, diagnosis by coding system, patient flow overview </li>
-<li>Calculated three metrics with YoY growth in healthcare quality: Length of Stay, Emergency Department, and Total Covered Cost, mapped groups of diagnosis by ICD-10-CM body system for health workers, and created filters to enable further details, notably hospital service areas, discharge year, patient cohort, and demographics </li></ul>
+<ul><li>Developed a dashboard to monitor 3-year healthcare quality from 8.4M+ records of hospital inpatient discharges across New York, featuring patient demographics, diagnosis by coding system, patient flow overview</li>
+<li>Calculated three metrics with YoY growth: Length of Stay, Emergency Department, and Total Covered Cost</li>
+<li>Grouped records and metrics into two classifications (APR and CCSR) to look for underutilized areas, and enable filters for further details, notably in hospital service areas, discharge year, and patient cohorts</li></ul>
 </details>
 
 🔗[Tableau](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/hospital-inpatient-discharges-NY-2020-2023/NY-Inpatient-Discharges) | 🏷️`data-analysis` `dashboarding` `hospital` `Tableau`
 
 <details>
-<summary><b>Influencer Marketing Campaign Dashboard</b></summary>
+<summary><b>Influencer Marketing Campaign Dashboard for a Media Agency</b> | MS Excel: PowerQuery</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/influencer-marketing-campaign/influencer-marketing-campaign.png">
 <br>
-<ul><li>Developed a dashboard from a 4-year data of influencers marketing campaign in Excel to track quarterly performance with notable metrics such as Conversion Rate, ROI, and ROAS </li>
-<li>Grouped the data with PowerQuery into tables by 3 different categories of Platform, Influencers Category, and Campaign Type, added dropdowns and slicers to provide baselines, filter individual charts, and compare metrics </li></ul>
+<ul><li>Transformed 4-year data of influencers marketing campaign into a dashboard of marketing metrics, notably Conversion Rate, ROI, and ROAS, to track quarterly performance and analyze high-converting campaigns </li>
+<li>Grouped the data with PowerQuery into 3 areas of analysis: Platform, Influencer Category, and Campaign Type, added filters for comparison, with slicers for average metrics as baselines, and dropdowns as individual charts </li></ul>
 </details>
 
 🔗[Dataset](https://www.kaggle.com/datasets/tfisthis/influencer-marketing-roi-dataset) 🔗[Report](https://drive.google.com/file/d/1FpND_NHQsOgmLXp4d_Jsp0XDDYey6OXb/view?usp=sharing) | 🏷️`data-analysis` `marketing` `Excel` `PowerQuery`
 
 <details>
-<summary><b>Market Research: AI Startup in Skincare At Malaysia</b></summary>
+<summary><b>Market Research, Skincare: Consumer Behavior and Awareness in AI</b> | MS Excel: PivotTable</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/market-research-AI-skincare-startup/market-research-dashboard-excel.png">
 <br>
-<ul><li>Designed a dashboard in Excel from 5,000+ responses across Malaysia to check for brand awareness in AI skincare start-up, along with addressing pain points and preferences in buying skincare for market research </li>
-<li>Proposed data-driven recommendations on both product development and marketing for AI skincare start-up from visualized responses of 19 skin types, 15 ingredient preferences, 8 product channels, and 5 marketplaces </li></ul>
+<ul><li>Designed a dashboard from 5,000+ responses across Malaysia to address pain points and preferences in buying skincare for market research, along with awareness of AI applications in skincare for product recommendation </li>
+<li>Proposed data-driven recommendations on product development and marketing for a start-up of AI in skincare from responses containing 19 skin types, 15 ingredient preferences, 8 product channels, and 5 marketplaces</li></ul>
 </details>
 
 🔗[Dataset](https://www.kaggle.com/datasets/mhazlimi/skincare-survey-among-malaysian-2021-2022) 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/market-research-AI-skincare-data-cleaning.ipynb) 🔗[Report](https://drive.google.com/file/d/11Nbtca308ZUmB9pdmfXv6bjKhTwXpkTR/view) | 🏷️`data-analysis` `market-research` `excel` `PowerQuery` 
 
 <details>
-<summary><b>OLIST Dashboard: Customer Sales and Sellers Marketing Funnel</b></summary>
+<summary><b>Customers Sales and Sellers Marketing Funnel: OLIST Brazil</b> | Python, Tableau</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/olist-dashboard/olist-customer-sales.png">
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/olist-dashboard/olist-sellers-marketing-funnel.png">
 <br>
-<ul><li>Conducted data processing and cohort analysis from 10+ relational e-commerce datasets in customers sales and sellers marketing funnel with Python to uncover behavioral and sales insights </li>
-<li>Proceeded to built two different dashboards in Tableau aimed towards insights for user acquisition, featuring 9 KPIs with MoM and QoQ, demographics, sales growth by product categories, landing pages, acquisition channels, and sales representatives </li></ul>
+<ul><li>Conducted cohort analysis of repurchase rate and data modeling from 10+ public relational datasets in customers sales and sellers marketing funnel for an e-commerce to discover behavioral and sales insights </li>
+<li>Built a dashboard aimed towards insights for user acquisition, featuring 9 KPIs with MoM and QoQ, sales growth by product categories, and B2B funnel of landing pages, acquisition channels, and sales representatives</li>
+<li>Found that in the latest month alone: Sao Paulo covers the majority of sales of 460.9K BRL (45.18% total) and MoM +19.8%, and categories of Health and Beauty, Bed Bath Table, and Telephony have positive MoM trends</li>
+<li>Found that in records of the latest quarter: the positive trends in >3-Stars Listings Rate, highest landing pages have 25% (37 in 148), and Paid Search, Organic Search, and Social channels have the highest conversion rates</li></ul>
 </details>
 
 🔗[Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) Python: 🔗[EDA](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/olist-dashboard/EDA-and-data-cleaning.ipynb) 🔗[data-analysis](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/olist-dashboard/data-analysis.ipynb) 🔗[Tableau](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/olist-dashboard/CustomerSales) | 🏷️ `e-commerce` `real-world-data` `python` `tableau`
 
 
 <details>
-<summary><b>Airline Loyalty Programs Dashboard</b></summary>
+<summary><b>Airline Loyalty Programs Dashboard for an Airline in Canada</b> | Tableau</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/airline-loyalty-programs/airline-loyalty-programs.png">
 <br>
-<ul><li>Developed a dashboard in Tableau from a 6-year loyalty history and flight activity data of a fictitious airline in Canada to display segments and behavior in 4,000 registered customers </li>
-<li>Assembled visuals of customer segmentation by six variables, demographics, quarterly cohort analysis, booked flights and points, and scorecards for metrics of revenue, CLV, and churn rate </li></ul>
+<ul><li>Analyzed customer segmentation, demographics, booked flights and points, and metrics of revenue, CLV, and churn rate from a 6-year loyalty history and flight activity of 15K+ customers on a fictitious airline in Canada </li>
+<li>Found that most users churned after 3 quarters through cohort analysis, a spike in booked flights and points across Jun and Dec, and the province of Toronto generating most revenue by $3.31B CAD </li></ul>
 </details>
 
 🔗[Dataset](https://www.kaggle.com/datasets/agungpambudi/airline-loyalty-campaign-program-impact-on-flights) 🔗[Tableau](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/airline-loyalty-programs-v2/Amethyst-Airlines) | 🏷️`subscription` `airline-data` `tableau`
 
 <details>
-<summary><b>E-Commerce Sales Dashboard, Ruby Goods</b></summary>
+<summary><b>E-Commerce Sales Dashboard, Ruby Goods</b> | Tableau</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/ecommerce-sales-excel/ecommerce-sales-excel.png">
 <br>
@@ -77,13 +80,12 @@ Thanks for checking in, and enjoy!
 🔗[Excel](https://1drv.ms/x/c/b036261636753096/ESauUFaaKbpEi41YXfd4qX0BjUHOaP0cHxV08j_lQyXd7A?e=JOtZzS) | 🏷️`sales` `e-commerce` `excel`
 
 <details>
-<summary><b>Inventory and Sales Dashboard: shop.arianagrande.com</b></summary>
+<summary><b>Inventory & Sales, 30-days Post-Album Release: shop.arianagrande.com</b> | Python, Power BI</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/ariana-grande-merch-inventory/inventory-and-sales-dashboard-00.png">
 <br>
-<ul><li>Developed a dashboard in Power BI from 800K+ real-time data to track inventory changes of a singer's merch shop from Shopify after the latest album release </li>
-<li>Calculated metrics of total estimated sales and number of products, along with creating filters of product search, album era, product type </li>
-<li>Visualized total sales and sold items by day, total sales by product and product type, and histories of inventory restocks </li></ul>
+<ul><li>Combined 800K+ real-time records mapped from 12 datasets x 2.5 days, streamlined data of sold items, estimated total sales, and limited edition items, tracked sales and inventory changes of a celebrity merch shop</li>
+<li>Found that Hoodie, T-Shirts, and Crewneck generate the most sales with >50% total of $585.8K USD, and the highest sales happening at 8th day with >4K sold items and a total of $162.6K USD</li></ul>
 </details>
 
 🔗[Dataset](https://www.kaggle.com/datasets/madroscla/ariana-grande-webstore-inventory) 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/ariana-grande-merch-inventory/EDA-and-data-processing.ipynb) | 🏷️`shopify` `inventory` `real-world-data` `power-bi`
@@ -100,51 +102,51 @@ Thanks for checking in, and enjoy!
 🔗[Tableau](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/DataCo-Supply-Chain/OrderDistribution) | 🏷️`e-commerce` `supply-chain` `big-data` `tableau`
 
 <details>
-<summary><b>Dashboard of Pharma Sales: Kimia Farma, Indonesia</b></summary>
+<summary><b>Pharma Sales Dashboard: Kimia Farma, Indonesia</b> | Looker Studio</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/pharma-sales/pharma-sales-kimia-farma.png">
 <br>
-<ul><li>Developed a dashboard in Looker Studio for drug sales of a pharmacy retail company using a 4-year period dataset of 600,000+ anonymized transactions in 1,762 branches across Indonesia </li>
-<li>Displayed 5 metrics aimed towards cross-functional stakeholders such as average ratings, total sales, and top product by profit, along with filters on year period, city, provinces, and main islands </li></ul>
+<ul><li>Analyzed total sales, sales by branch, top product by profit, and quarters with most profit from 600K+ pharma retail transactions in a 4-year period, 70 cities, 34 provinces, 6 islands, and 1,762 branches across Indonesia</li>
+<li>Found that Q4 2022 generates the most profit, the island of Java generates 45.24% out of total 347.0B IDR, the branch of Subang converts most sales with IDR 12.18B, and the top product generating 1.391B IDR of profit</li></ul>
 </details>
 
 🔗[Looker](https://lookerstudio.google.com/u/0/reporting/1e26a0ae-fa0e-4357-8fee-8af1d2484a87/page/O4raE) | 🏷️`dashboarding` `pharma` `looker`
 
 <details>
-<summary><b>SportsLogs: Sports Logging Web App Dashboard</b></summary>
+<summary><b>SportsLogs: A Coach’s Web App to Monitor Athletes’ Performances</b> | Python: Streamlit</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/sports-logs/sports-logs.png">
 <br>
-<ul><li>Processed 10+ datasets (mainly in JSON format) from biometrics sensor of FitBit, and developed a web-app dashboard with matplotlib and Streamlit in Python to track performance of 16 athletes across 5 months </li>
-<li>Created a total of 24 functions for data cleaning and data visualization in both by individual and by team, showcasing physiological metrics such as sleep stages, active minutes, HR zones, and SRPE by sport activities </li></ul>
+<ul><li>Developed a web app to monitor performance of 16 athletes across 5 months, visualizing physiological metrics with matplotlib and seaborn: from sleep stages, heart rate zones, wellness score, up to SRPE by sport activities</li>
+<li>Created 24 functions for data cleaning and visualization both as individuals and as a team, derived from 10+ JSON datasets in FitBit wearable sensors, Google Forms and PMSys for logging in meals and perceived exertion</li></ul>
 </details>
 
 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/sports-logs/blob/main/notebook/EDA-and-data-processing.ipynb) 🔗[Github](https://github.com/itsalamhere/sports-logs) 🔗[Streamlit](https://sports-logs-ycdcdsxzjxlppdp3zrjxao.streamlit.app/) | 🏷️`data-visualization` `dashboarding` `web-development` `sport` `Python` `Streamlit`  
 
 <details>
-<summary><b>Alam's Productivity Tracker</b></summary>
+<summary><b>Alam's Productivity Tracker</b> | Google Sheets, Looker Studio</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/productivity-tracker/productivity-tracker-looker.png">
 <br>
 <ul><li>Conducted 2+ years worth of data entry in productivity metrics such as Pomodoro sessions, task chunks, and notable milestones from progress archive in a study-streaming platform </li>
-<li>Transformed the data into a dashboard with Google Sheet and Google Looker Studio with charts such as cumulative progress by chunks and read books sorted by recent date. </li></ul>
+<li>Transformed the data into a dashboard with charts such as cumulative progress by chunks and read books sorted by recent date. </li></ul>
 </details>
 
 🔗[Looker](https://lookerstudio.google.com/reporting/a13a8300-6ec0-4c8e-a750-ca3b258f59fd/page/bJDYE) | 🏷️`dashboarding` `personal-project` `looker`
 
 <details>
-<summary><b>YouTube Metrics Web App Dashboard</b></summary>
+<summary><b>Web App for Youtube Engagement and Conversion Metrics</b> | Python: Streamlit, Plotly</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/youtube-metrics/youtube-metrics.png">
 <br>
-<ul><li>Transformed relational datasets of performance in forms of video engagement and conversion, comments, and 2-year real-time daily statistics across 200+ YouTube videos, into a web app with Plotly and Streamlit in Python </li>
-<li>Created two features: Aggregate Metrics, displaying 10 KPIs with YoY growth in engagement and performance, and Individual Video Analysis, showing views distribution by countries, along with views 30 days after published </li></ul>
+<ul><li>Developed a web app to track engagement and conversion metrics of a YouTube channel with 200+ videos across 2 years, analyzed views 30 days after published, along with views by top 10 countries within each video</li>
+<li>Found that on average: videos are viewed at 41.2% total duration around 2.8k to 13.2k views, with engagement ratio of 0.1 and RPM of $4.40 USD, where US, India, UK, Canada, and Germany covering the top 5 countries</li></ul>
 </details>
 
 🔗[Github](https://github.com/itsalamhere/YT-dashboard-streamlit) 🔗[Streamlit](https://yt-dashboard-app-k5smefz5gaj39bweayxre2.streamlit.app/) | 🏷️`data-visualization` `dashboarding` `web-development` `marketing` `business` `YouTube` `Python` `Streamlit`  
 
 <details>
-<summary><b>Data Platform for Automation in Drug Clearance Letter Generation</b></summary>
+<summary><b>Data Platform for Automation in Drug Clearance Letter Generation</b> | Google Workspace, Google App Script</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/drug-clearance-letter/drug-clearance-letter.png">
 <br>
@@ -155,23 +157,24 @@ Thanks for checking in, and enjoy!
 🔗[Loom](https://www.loom.com/share/6d38b47cc3ca48c6b9edf49bea05985e) | 🏷️`data-platform` `automation` `google-sheets` `google-app-script`
 
 <details>
-<summary><b>Research Payments of Non-Covered Recipient Entity (NCRE) in the United States 2023</b></summary>
+<summary><b>Healthcare Research Payments Distribution, US, 2023</b> | SQL: Google BigQuery, Tableau</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/US-research-payments/US-research-payments.png">
 <br>
-<ul><li>Visualized a map-based dashboard of research payments from ~400,000 records in CMS OpenPayments of non-teaching hospital institutions (NCREs) in the US with Tableau integrated with GCP </li>
-<li>Showcased insights by data analysis in SQL (BigQuery) such as total records in research by state and city, and most-funded research by therapeutic areas, products, manufacturing companies, and NCREs or institutions </li></ul>
+<ul><li>Visualized healthcare research payments distribution in 2023 towards non-teaching-hospital institutions (NCRE) in the US by states, therapeutic areas, products, and institutions from ~400,000 records in CMS OpenPayments</li>
+<li>Found that four states cover >20k records with a cumulative fund of $1.156T, vaccine of Moderna totally cover Infectious Diseases as the top therapeutic areas with 85.6k records at $151.6M, followed by Oncology with 57.6k records at $1.449B, and Diabetes with 41.2k records at $40M pioneered by Rybelsus and Ozempic</li></ul>
 </details>
 
 🔗[Dataset](https://openpaymentsdata.cms.gov/) 🔗[Github](https://github.com/itsalamhere/research-payments-ncre-2023/blob/main/README.md) 🔗[Tableau](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/research-payments-NCRE-2023/ResearchPayments2023-NCREs) | 🏷️`healthcare` `RnD` `CMS` `real-world-data` `BigQuery` `Python` `Tableau`
 
 <details>
-<summary><b>Product Segmentation and Customer Classification in an Online Retail Company</b></summary>
+<summary><b>Product Segmentation and Customer Classification from Retail Transactions</b> | Python</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/clustering-online-retail/clustering-online-retail.png">
 <br>
-<ul><li>Transformed 1,000,000+ online retail transactions in UK from 40+ countries into 6 categories of products and 11 profiles of customers with Python to identify patterns and craft strategies for sales and marketing teams </li>
-<li>Creating a predictive model by clustering data with evaluation methods to define optimal number of groups with best similarities, and explored 9 ML algorithms resulting in a model accuracy of 91.5389% </li></ul>
+<ul><li>Turned 1M+ online retail transactions in UK into 6 categories of products, and then 11 profiles of customers from the basket price of each product categories to identify patterns and craft strategies in sales and marketing</li>
+<li>Utilized evaluation methods and PCA to find optimal number by best similarities for products and customers</li>
+<li>Built a customer segmentation model to define profile of customers from average basket price and percentages in each product categories, and explored 9 machine learning algorithms, resulting in final accuracy of 91.5389%</li></ul>
 </details>
 
 🔗[Dataset](https://archive.ics.uci.edu/dataset/502/online+retail+ii) 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/product-segmentation-and-customer-classification.ipynb) | 🏷️`clustering` `k-means` `wordcloud` `pca` `machine-learning` `marketing-data-science`
@@ -186,12 +189,12 @@ Thanks for checking in, and enjoy!
 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/ab-testing-commitment-check-udacity.ipynb) | 🏷️`a/b-testing` `data-analysis` `Python`
 
 <details>
-<summary><b>Drug Reviews on drugs.com: Dashboard and Sentiment Prediction</b></summary>
+<summary><b>Drug Ratings Dashboard and Reviews Sentiment Prediction</b> | Python, SQL: Postgres, Tableau</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/drug-reviews/drug-reviews.png">
 <br>
-<ul><li>Developed drug brands ratings dashboard in Tableau from 390,000+ records in drugs.com, conducted data analysis in PostgreSQL, and modeled sentiment prediction from reviews in Python with accuracy of 80.98 % </li>
-<li>Conducted large-scale data cleaning of drug reviews, implementing HIPAA-compliant workflows to protect patient privacy, and streamlined drug names into three new columns of drug brands, usages, and generic names </li></ul>
+<ul><li>Built drug distribution by therapeutic areas and customer-based drug ratings by brands and generic names from 390k+ records in drugs.com, and modeled sentiment prediction from reviews with final accuracy of 80.98 %</li>
+<li>Conducted large-scale data cleaning of drug reviews, implementing HIPAA workflows to protect patient privacy, and streamlined mixed formats into three columns of drug brands, drug usages or specialties, and generic names</li></ul>
 </details>
 
 🔗[Dataset](https://data.mendeley.com/datasets/64cc5w5dxy/1) 🔗[Github](https://github.com/itsalamhere/drug-reviews) 🔗[Tableau (updated with BigQuery)](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/DrugReviews-bigquery/drug-reviews-bigquery) 🔗[nbsanity (for sentiment-pred)](http://nbsanity.com/static/b1bbbf35ad4b1b11d37b82ebc47586eb/04-sentiment-prediction.html) | 🏷️`big-data` `data-cleaning` `Python` `PostgreSQL` `BigQuery` `Tableau` `natural-language-processing`
@@ -230,9 +233,13 @@ This project visualizes the spread of COVID-19 in the US daily in 2020-2023 from
 
 
 <details>
-<summary><b>Predicting Hepatitis C</b></summary>
+<summary><b>Prediction of Hepatitis C from Lab Results of Blood Biomarkers</b> | Python</summary>
 <br>
-This project predicts patients of Hepatitis C based on a dataset of laboratory blood test using nine models of machine learning, including <b>RandomForest(), SVC(), up to GradientBoosting() and VotingClassifier()</b>
+<ul><li>Developed a model to predict patients with Hepatitis C from 615 lab results of 10 blood biomarkers</li>
+<li>Imputed 28 missing data (4.55%) in several biomarkers with average values to preserve the remaining data</li>
+<li>Utilized Synthetic Minority Oversampling Technique (SMOTE) to have a balanced ratio in data representation</li>
+<li>Tested 9 algorithms for classification along with hyperparameter tuning, resulting in a final accuracy of 97.297%</li>
+</ul>
 </details>
 
 🔗[Dataset](https://www.kaggle.com/datasets/fedesoriano/hepatitis-c-dataset) 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/classifying_hepatitis_c.ipynb) | 🏷️`machine-learning` `healthcare-data`
@@ -249,7 +256,8 @@ This project predicts MVP in NBA seasons in 2020 to 2023 through three steps: co
 <details>
 <summary><b>Detecting Pneumonia in X-Ray Images</b></summary>
 <br>
-This project detect patients with pneumonia through a dataset of patients' X-Ray images by utilizing Deep Learning, specifically convolutional neural network <b>Convolutional Neural Network (CNN)</b> and Transfer Learning of <b>ResNet50V2</b>. 
+<ul><li>Built a deep learning model for computer vision by detecting pneumonia in X-Ray images using algorithms of Convolutional Neural Network (CNN) and Transfer Learning (ResNet50V2), with a final accuracy of 84.135%</li>
+<li>Applied data augmentation to introduce new variations in the images, and developed the model by adding layers and hyperparameter tuning to prevent overfitting: Conv2D, MaxPooling2D, early stopping and regularization</li></ul>
 </details>
 
 🔗[Dataset](https://dsserver-prod-resources-1.s3.amazonaws.com/cnn/xray_dataset.tar.gz) 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/detecting_pneumonia_in_xray_images.ipynb) | 🏷️`deep-learning` `transfer-learning` `biomedical-image-processing` 
