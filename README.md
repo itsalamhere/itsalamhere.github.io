@@ -7,7 +7,7 @@ I've been developing projects in healthcare and business, turning  data to insig
 Thanks for checking in, and enjoy!
 
 <details>
-<summary><b>Healthcare Quality Dashboard from Hospital Inpatient Discharges in New York</b> | Tableau</summary>
+<summary><b>Healthcare Quality Dashboard from <br>Hospital Inpatient Discharges in New York</b> | Tableau</summary>
 
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/NY-inpatient-discharges/NY-inpatient-discharges.png">
@@ -20,7 +20,7 @@ Thanks for checking in, and enjoy!
 🔗[Tableau](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/hospital-inpatient-discharges-NY-2020-2023/NY-Inpatient-Discharges) | 🏷️`data-analysis` `dashboarding` `hospital` `Tableau`
 
 <details>
-<summary><b>Influencer Marketing Campaign Dashboard for a Media Agency</b> | MS Excel: PowerQuery</summary>
+<summary><b>Influencer Marketing Campaign <br>Dashboard for a Media Agency</b> | MS Excel: PowerQuery</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/influencer-marketing-campaign/influencer-marketing-campaign.png">
 <br>
@@ -31,7 +31,7 @@ Thanks for checking in, and enjoy!
 🔗[Dataset](https://www.kaggle.com/datasets/tfisthis/influencer-marketing-roi-dataset) 🔗[Report](https://drive.google.com/file/d/1FpND_NHQsOgmLXp4d_Jsp0XDDYey6OXb/view?usp=sharing) | 🏷️`data-analysis` `marketing` `Excel` `PowerQuery`
 
 <details>
-<summary><b>Market Research, Skincare: Consumer Behavior and Awareness in AI</b> | MS Excel: PivotTable</summary>
+<summary><b>Market Research, Skincare: <br>Consumer Behavior and Awareness in AI</b> | MS Excel: PivotTable</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/market-research-AI-skincare-startup/market-research-dashboard-excel.png">
 <br>
@@ -42,7 +42,7 @@ Thanks for checking in, and enjoy!
 🔗[Dataset](https://www.kaggle.com/datasets/mhazlimi/skincare-survey-among-malaysian-2021-2022) 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/market-research-AI-skincare-data-cleaning.ipynb) 🔗[Report](https://drive.google.com/file/d/11Nbtca308ZUmB9pdmfXv6bjKhTwXpkTR/view) | 🏷️`data-analysis` `market-research` `excel` `PowerQuery` 
 
 <details>
-<summary><b>Customers Sales and Sellers Marketing Funnel: OLIST Brazil</b> | Python, Tableau</summary>
+<summary><b>Customers Sales and Sellers Marketing Funnel: <br>OLIST Brazil</b> | Python, Tableau</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/olist-dashboard/olist-customer-sales.png">
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/olist-dashboard/olist-sellers-marketing-funnel.png">
@@ -57,7 +57,7 @@ Thanks for checking in, and enjoy!
 
 
 <details>
-<summary><b>Airline Loyalty Programs Dashboard for an Airline in Canada</b> | Tableau</summary>
+<summary><b>Airline Loyalty Programs Dashboard <br>for an Airline in Canada</b> | Tableau</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/airline-loyalty-programs/airline-loyalty-programs.png">
 <br>
@@ -91,7 +91,7 @@ Thanks for checking in, and enjoy!
 🔗[Dataset](https://www.kaggle.com/datasets/madroscla/ariana-grande-webstore-inventory) 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/ariana-grande-merch-inventory/EDA-and-data-processing.ipynb) | 🏷️`shopify` `inventory` `real-world-data` `power-bi`
 
 <details>
-<summary><b>DataCo Supply Chain Dashboard</b></summary>
+<summary><b>DataCo Supply Chain Dashboard</b> | Tableau</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/dataco-supply-chain/dataco-supply-chain.png">
 <br>
@@ -113,7 +113,7 @@ Thanks for checking in, and enjoy!
 🔗[Looker](https://lookerstudio.google.com/u/0/reporting/1e26a0ae-fa0e-4357-8fee-8af1d2484a87/page/O4raE) | 🏷️`dashboarding` `pharma` `looker`
 
 <details>
-<summary><b>SportsLogs: A Coach’s Web App to Monitor Athletes’ Performances</b> | Python: Streamlit</summary>
+<summary><b>SportsLogs: A Coach’s Web App to <br>Monitor Athletes’ Performances</b> | Python: Streamlit</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/sports-logs/sports-logs.png">
 <br>
@@ -135,7 +135,7 @@ Thanks for checking in, and enjoy!
 🔗[Looker](https://lookerstudio.google.com/reporting/a13a8300-6ec0-4c8e-a750-ca3b258f59fd/page/bJDYE) | 🏷️`dashboarding` `personal-project` `looker`
 
 <details>
-<summary><b>Web App for Youtube Engagement and Conversion Metrics</b> | Python: Streamlit, Plotly</summary>
+<summary><b>Web App for Youtube Engagement <br>and Conversion Metrics</b> | Python: Streamlit, Plotly</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/youtube-metrics/youtube-metrics.png">
 <br>
@@ -157,7 +157,7 @@ Thanks for checking in, and enjoy!
 🔗[Loom](https://www.loom.com/share/6d38b47cc3ca48c6b9edf49bea05985e) | 🏷️`data-platform` `automation` `google-sheets` `google-app-script`
 
 <details>
-<summary><b>Healthcare Research Payments Distribution, US, 2023</b> | SQL: Google BigQuery, Tableau</summary>
+<summary><b>Healthcare Research Payments Distribution, <br>US, 2023</b> | SQL: Google BigQuery, Tableau</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/US-research-payments/US-research-payments.png">
 <br>
@@ -168,7 +168,7 @@ Thanks for checking in, and enjoy!
 🔗[Dataset](https://openpaymentsdata.cms.gov/) 🔗[Github](https://github.com/itsalamhere/research-payments-ncre-2023/blob/main/README.md) 🔗[Tableau](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/research-payments-NCRE-2023/ResearchPayments2023-NCREs) | 🏷️`healthcare` `RnD` `CMS` `real-world-data` `BigQuery` `Python` `Tableau`
 
 <details>
-<summary><b>Product Segmentation and Customer Classification from Retail Transactions</b> | Python</summary>
+<summary><b>Product Segmentation and Customer Classification <br>from Retail Transactions</b> | Python</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/clustering-online-retail/clustering-online-retail.png">
 <br>
@@ -189,7 +189,7 @@ Thanks for checking in, and enjoy!
 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/ab-testing-commitment-check-udacity.ipynb) | 🏷️`a/b-testing` `data-analysis` `Python`
 
 <details>
-<summary><b>Drug Ratings Dashboard and Reviews Sentiment Prediction</b> | Python, SQL: Postgres, Tableau</summary>
+<summary><b>Drug Ratings Dashboard and <br>Reviews Sentiment Prediction</b> | Python, SQL: Postgres, Tableau</summary>
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/drug-reviews/drug-reviews.png">
 <br>
@@ -233,7 +233,7 @@ This project visualizes the spread of COVID-19 in the US daily in 2020-2023 from
 
 
 <details>
-<summary><b>Prediction of Hepatitis C from Lab Results of Blood Biomarkers</b> | Python</summary>
+<summary><b>Prediction of Hepatitis C from <br>Lab Results of Blood Biomarkers</b> | Python</summary>
 <br>
 <ul><li>Developed a model to predict patients with Hepatitis C from 615 lab results of 10 blood biomarkers</li>
 <li>Imputed 28 missing data (4.55%) in several biomarkers with average values to preserve the remaining data</li>
@@ -254,7 +254,7 @@ This project predicts MVP in NBA seasons in 2020 to 2023 through three steps: co
 🔗[GitHub](https://github.com/itsalamhere/predicting-mvp-in-nba-seasons/tree/main) nbviewer: 🔗[1-web-scraping](https://nbviewer.org/github/itsalamhere/predicting-mvp-in-nba-seasons/blob/main/1-web_scraping.ipynb) 🔗[2-data-cleaning](https://nbviewer.org/github/itsalamhere/predicting-mvp-in-nba-seasons/blob/main/2-data_cleaning.ipynb) 🔗[3-mvp-pred](https://nbviewer.org/github/itsalamhere/predicting-mvp-in-nba-seasons/blob/main/3-mvp_predictions.ipynb) | 🏷️`web-scraping` `machine-learning` `real-world-data`
 
 <details>
-<summary><b>Detecting Pneumonia in X-Ray Images</b></summary>
+<summary><b>Detection of Pneumonia from Chest X-Ray Images</b> | Python</summary>
 <br>
 <ul><li>Built a deep learning model for computer vision by detecting pneumonia in X-Ray images using algorithms of Convolutional Neural Network (CNN) and Transfer Learning (ResNet50V2), with a final accuracy of 84.135%</li>
 <li>Applied data augmentation to introduce new variations in the images, and developed the model by adding layers and hyperparameter tuning to prevent overfitting: Conv2D, MaxPooling2D, early stopping and regularization</li></ul>
