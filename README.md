@@ -256,7 +256,8 @@ Thanks for checking in, and enjoy!
 
 </details>
 
-🔗[Dataset](https://archive.ics.uci.edu/dataset/502/online+retail+ii) 🔗[Github](https://github.com/itsalamhere/revenue-prediction/tree/main) nbviewer: 🔗[01-EDA](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/01-EDA-and-data-cleaning.ipynb) 🔗[02-data-viz](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/02-data-visualization.ipynb) 🔗[03-feature-eng](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/03-feature-engineering.ipynb) 🔗[04-revenue-pred](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/04-revenue-prediction.ipynb) 
+🔗[Dataset](https://archive.ics.uci.edu/dataset/502/online+retail+ii) 🔗[Github](https://github.com/itsalamhere/revenue-prediction/tree/main) nbviewer: 
+<br>🔗[01-EDA](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/01-EDA-and-data-cleaning.ipynb) 🔗[02-data-viz](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/02-data-visualization.ipynb) 🔗[03-feature-eng](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/03-feature-engineering.ipynb) 🔗[04-revenue-pred](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/04-revenue-prediction.ipynb) 
 
 <details>
 <summary><b>COVID-19 Spread in the United States</b></summary>
@@ -352,9 +353,12 @@ This project forecasts future trades of stocks in Yahoo! Stock Price using deep 
 <summary><b>Predicting Listing Gains of the Indian IPO Market</b></summary>
 <br>
 This project predicts companies that has listing gains across the Indian IPO market from a dataset of moneycontrol consisting of company names with its issues size and price and subscriptions from several entities. It begins from data exploration and visualization, treatment of outliers, and defining the classification model with deep neural network.
+
+🏷️`deep-learning` `neural-network`
+
 </details>
 
-🔗[Dataset](https://www.moneycontrol.com/ipo/listed-ipos/?classic=true) 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/predicting_listing_gains_in_indian_ipo_market.ipynb) | 🏷️`deep-learning` `neural-network`
+🔗[Dataset](https://www.moneycontrol.com/ipo/listed-ipos/?classic=true) 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/predicting_listing_gains_in_indian_ipo_market.ipynb) 
 
 <details>
 <summary><b>Classifying Heart Disease</b></summary>
